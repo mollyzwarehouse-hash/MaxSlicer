@@ -1,5 +1,5 @@
 # MaxSlicer
-MaxSlice Native brings model preparation, PrusaSlicer-based slicing, G-code preview, and QIDI printer file transfer into one desktop application. It is built with C++20, Dear ImGui, and Direct3D 11. The desktop application does not require Python, Qt, or a web renderer.
+MaxSlicer brings model preparation, PrusaSlicer-based slicing, G-code preview, and QIDI printer file transfer into one desktop application. It is built with C++20, Dear ImGui, and Direct3D 11. The desktop application does not require Python, Qt, or a web renderer.
 
 > **Printer compatibility:** The generated printer profile targets the original QIDI X-MAX. It is not a profile for the X-MAX 3 or other QIDI models.
 
