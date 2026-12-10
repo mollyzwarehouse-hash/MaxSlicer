@@ -1,0 +1,10 @@
+/build/
+/.vs/
+*.user
+*.suo
+MaxSliceNative.ini
+*.pdb
+*.ilk
+*.obj
+*.gcode
+*_MaxSliceJob/

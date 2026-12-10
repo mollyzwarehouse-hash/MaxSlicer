@@ -1,0 +1,26 @@
+{
+  "name": "QIDI X-MAX Original",
+  "bed_x_mm": 300,
+  "bed_y_mm": 250,
+  "max_z_mm": 300,
+  "origin": "front-left",
+  "nozzle_diameter_mm": 0.4,
+  "filament_diameter_mm": 1.75,
+  "extruder_count": 1,
+  "gcode_flavor": "marlin",
+  "retraction_mm": 2.0,
+  "bed_shape": "0x0,300x0,300x250,0x250",
+  "quality_layer_heights_mm": [0.28, 0.20, 0.12],
+  "machine_limits_usage": "time_estimate_only",
+  "machine_limits": {
+    "x_feedrate_mm_s": 60,
+    "y_feedrate_mm_s": 60,
+    "z_feedrate_mm_s": 8,
+    "extruder_feedrate_mm_s": 40,
+    "x_acceleration_mm_s2": 1000,
+    "y_acceleration_mm_s2": 1000,
+    "z_acceleration_mm_s2": 100,
+    "extruder_acceleration_mm_s2": 5000
+  },
+  "notes": "Conservative single-extruder baseline. Machine limits are for time estimates only and are not emitted as firmware commands. Confirm installed hotend/nozzle, start/end G-code and firmware limits before real prints."
+}
